@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>スベスベマンジュウガニ - メンバープレイリスト</title>
+<meta name="description" content="バンド「スベスベマンジュウガニ」メンバーが選ぶプレイリスト集">
+<style>
+  :root {
+    color-scheme: light;
+    --bg: #ffffff;
+    --fg: #111111;
+    --muted: #6b7280;
+    --shadow: 0 4px 16px rgba(0,0,0,0.08);
+    --am: #FA243C;
+    --sp: #1ED760;
+    --disabled-bg: #ebebeb;
+    --disabled-fg: #b0b0b0;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Yu Gothic", system-ui, sans-serif;
+    background: var(--bg);
+    color: var(--fg);
+    line-height: 1.5;
+    -webkit-font-smoothing: antialiased;
+  }
+  .hero {
+    width: 100%;
+    height: auto;
+    display: block;
+  }
+  .container {
+    max-width: 480px;
+    margin: 0 auto;
+    padding: 32px 20px 80px;
+  }
+  .header {
+    text-align: center;
+    margin-bottom: 56px;
+  }
+  .header h1 {
+    font-size: 22px;
+    font-weight: 700;
+    margin: 0 0 8px;
+    letter-spacing: 0.04em;
+  }
+  .header p {
+    font-size: 13px;
+    color: var(--muted);
+    margin: 0;
+  }
+  .member {
+    margin-bottom: 64px;
+    text-align: center;
+  }
+  .member img {
+    width: 100%;
+    max-width: 320px;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    border-radius: 12px;
+    display: block;
+    margin: 0 auto 20px;
+    box-shadow: var(--shadow);
+  }
+  .member h2 {
+    font-size: 18px;
+    font-weight: 600;
+    margin: 0 0 20px;
+    letter-spacing: 0.02em;
+  }
+  .buttons {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    max-width: 320px;
+    margin: 0 auto;
+  }
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 14px 20px;
+    border-radius: 999px;
+    font-weight: 600;
+    font-size: 14px;
+    text-decoration: none;
+    color: #fff;
+    transition: opacity 0.2s, transform 0.1s;
+  }
+  .btn:hover { opacity: 0.88; }
+  .btn:active { transform: scale(0.98); }
+  .btn.apple { background: var(--am); }
+  .btn.spotify { background: var(--sp); }
+  .btn.disabled {
+    background: var(--disabled-bg);
+    color: var(--disabled-fg);
+    cursor: not-allowed;
+    pointer-events: none;
+  }
+  .icon-am, .icon-sp {
+    width: 18px;
+    height: 18px;
+    background-color: currentColor;
+    -webkit-mask: no-repeat center / contain;
+            mask: no-repeat center / contain;
+    flex-shrink: 0;
+  }
+  .icon-am {
+    -webkit-mask-image: url("assets/icon-applemusic.svg");
+            mask-image: url("assets/icon-applemusic.svg");
+  }
+  .icon-sp {
+    -webkit-mask-image: url("assets/icon-spotify.svg");
+            mask-image: url("assets/icon-spotify.svg");
+  }
+  .footer {
+    text-align: center;
+    font-size: 11px;
+    color: var(--muted);
+    margin-top: 24px;
+    letter-spacing: 0.04em;
+  }
+</style>
+</head>
+<body>
+<img class="hero" src="assets/header.jpg" alt="">
+<div class="container">
+  <header class="header">
+    <h1>スベスベマンジュウガニ</h1>
+    <p>メンバーが選ぶプレイリスト</p>
+  </header>
+
+  <section class="member">
+    <img src="assets/kubo.jpg" alt="久保祐馬">
+    <h2>久保 祐馬</h2>
+    <div class="buttons">
+      <a class="btn apple" href="https://music.apple.com/jp/playlist/%E4%B9%85%E4%BF%9D%E7%A5%90%E9%A6%AC%E3%81%AE%E3%83%97%E3%83%AC%E3%82%A4%E3%83%AA%E3%82%B9%E3%83%88/pl.u-8aAVXkyFvJqEP1z" target="_blank" rel="noopener">
+        <span class="icon-am" aria-hidden="true"></span>
+        Apple Music で聴く
+      </a>
+      <a class="btn spotify" href="https://open.spotify.com/playlist/5fpMIDmanp1AAX0UolfbZK?si=sXX79LmdQySSVFDmHjXgiA" target="_blank" rel="noopener">
+        <span class="icon-sp" aria-hidden="true"></span>
+        Spotify で聴く
+      </a>
+    </div>
+  </section>
+
+  <section class="member">
+    <img src="assets/kojima.jpg" alt="小島大平">
+    <h2>小島 大平</h2>
+    <div class="buttons">
+      <a class="btn apple" href="https://music.apple.com/jp/playlist/%E5%B0%8F%E5%B3%B6%E5%A4%A7%E5%B9%B3%E3%81%AE%E3%83%97%E3%83%AC%E3%82%A4%E3%83%AA%E3%82%B9%E3%83%88/pl.u-8aAVXv1IvJqEP1z" target="_blank" rel="noopener">
+        <span class="icon-am" aria-hidden="true"></span>
+        Apple Music で聴く
+      </a>
+      <a class="btn spotify" href="https://open.spotify.com/playlist/6F6YpNgMIDuU8peRVYTsDe?si=18HPB_H8SlqzcxIHfMqA7Q" target="_blank" rel="noopener">
+        <span class="icon-sp" aria-hidden="true"></span>
+        Spotify で聴く
+      </a>
+    </div>
+  </section>
+
+  <section class="member">
+    <img src="assets/suzuki.jpg" alt="鈴木基晃">
+    <h2>鈴木 基晃</h2>
+    <div class="buttons">
+      <a class="btn apple" href="https://music.apple.com/jp/playlist/%E9%88%B4%E6%9C%A8%E5%9F%BA%E6%99%83%E3%81%AE%E3%83%97%E3%83%AC%E3%82%A4%E3%83%AA%E3%82%B9%E3%83%88/pl.u-WabZ6WVseNGzrKa" target="_blank" rel="noopener">
+        <span class="icon-am" aria-hidden="true"></span>
+        Apple Music で聴く
+      </a>
+      <a class="btn spotify" href="https://open.spotify.com/playlist/0Cz4T11jBKOMJ91ARKG02Q?si=Y5DJXjLrQcqcbkS9fSj2yQ" target="_blank" rel="noopener">
+        <span class="icon-sp" aria-hidden="true"></span>
+        Spotify で聴く
+      </a>
+    </div>
+  </section>
+
+  <section class="member">
+    <img src="assets/terada.jpg" alt="寺田竜矢">
+    <h2>寺田 竜矢</h2>
+    <div class="buttons">
+      <a class="btn apple" href="https://music.apple.com/jp/playlist/%E5%AF%BA%E7%94%B0%E7%AB%9C%E7%9F%A2%E3%81%AE%E3%83%97%E3%83%AC%E3%82%A4%E3%83%AA%E3%82%B9%E3%83%88/pl.u-WabZ6rRCeNGzrKa" target="_blank" rel="noopener">
+        <span class="icon-am" aria-hidden="true"></span>
+        Apple Music で聴く
+      </a>
+      <a class="btn spotify" href="https://open.spotify.com/playlist/6qMWT329w4sPtewtV6vl4B?si=OQRgQLNKR3a0NgB0wi3uJg" target="_blank" rel="noopener">
+        <span class="icon-sp" aria-hidden="true"></span>
+        Spotify で聴く
+      </a>
+    </div>
+  </section>
+
+  <section class="member">
+    <img src="assets/nakamura.jpg" alt="中村颯太">
+    <h2>中村 颯太</h2>
+    <div class="buttons">
+      <span class="btn apple disabled">
+        <span class="icon-am" aria-hidden="true"></span>
+        Apple Music で聴く
+      </span>
+      <span class="btn spotify disabled">
+        <span class="icon-sp" aria-hidden="true"></span>
+        Spotify で聴く
+      </span>
+    </div>
+  </section>
+
+  <section class="member">
+    <img src="assets/yoshikawa.jpg" alt="吉川恵">
+    <h2>吉川 恵</h2>
+    <div class="buttons">
+      <span class="btn apple disabled">
+        <span class="icon-am" aria-hidden="true"></span>
+        Apple Music で聴く
+      </span>
+      <span class="btn spotify disabled">
+        <span class="icon-sp" aria-hidden="true"></span>
+        Spotify で聴く
+      </span>
+    </div>
+  </section>
+
+  <footer class="footer">© スベスベマンジュウガニ</footer>
+</div>
+</body>
+</html>
